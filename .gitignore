@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+test/
+doc/
+coverage/
+backend/__pycache__
+.venv/
+.vscode/
+.DS_Store
+*.log
+*.db
+.env*
+.http
+!.env.example
+info.txt
+package-lock.json
